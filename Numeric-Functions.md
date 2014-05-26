@@ -1,6 +1,6 @@
 ##Numeric Functions
 
-All of the AQL numeric functions can be mapped to `System.Math`.
+All of the AQL numeric functions are mapped to `System.Math`.
 
 ###Example
 ```csharp
