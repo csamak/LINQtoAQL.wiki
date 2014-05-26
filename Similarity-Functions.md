@@ -25,4 +25,4 @@ For an example of each function, view the relevant [tests](https://github.com/cs
 * edit-distance : `str.EditDistance(otherStr)` or `myList.EditDistance(otherList)`
 * edit-distance-check : `str.EditDistanceCheck(other, 4)` or `list.EditDistanceCheck(other, 3)`
 * similarity-jaccard : `list.Jaccard(otherList)`
-* similarity-jaccard-check : `list.JaccardkCheck(other, threshold)`
+* similarity-jaccard-check : `list.JaccardCheck(other, threshold)`
